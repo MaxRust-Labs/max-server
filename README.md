@@ -2,6 +2,8 @@
 
 # MaxServer
 
+[0.2.0 roadmap](https://github.com/MaxRust-Labs/max-server/blob/main/ROADMAP.md) · [Milestone](https://github.com/MaxRust-Labs/max-server/milestone/1) · [All roadmaps](https://github.com/MaxRust-Labs/.github/blob/main/ROADMAP.md)
+
 **Planned** · This repository currently contains documentation only.
 
 A self-hosted server for multiple Mobile and Web sessions. The plan includes Docker Compose, REST, WebSocket events and signed webhooks.
